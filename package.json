@@ -1,0 +1,25 @@
+{
+  "name": "arokick-online",
+  "version": "1.1.0",
+  "description": "AroKick Online - jogo 2D multiplayer por salas, pronto para deploy em Render ou Railway.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "check": "node --check server.js && node --check public/client.js"
+  },
+  "dependencies": {},
+  "engines": {
+    "node": ">=18"
+  },
+  "private": true,
+  "license": "UNLICENSED",
+  "keywords": [
+    "game",
+    "multiplayer",
+    "nodejs",
+    "websocket",
+    "futebol",
+    "arokick"
+  ]
+}
